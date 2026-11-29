@@ -78,6 +78,14 @@
         },
         {
           "@type": "Question",
+          "name": "How do I calculate cubic feet for a pallet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Multiply the pallet's length × width × height in inches and divide by 1,728. Example: a standard 48 × 40 in pallet stacked to 60 in total height is 48 × 40 × 60 = 115,200 in³ ÷ 1,728 = 66.67 cu ft. That volume divided into the weight gives the density that sets the freight class."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Is the class from this calculator guaranteed?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -769,7 +777,7 @@
             </dl>
           </div>
         </div>
-        <p class="formula">Formula: <code>cubic feet = L × W × H (in) ÷ 1,728</code>; <code>density = total weight ÷ total cubic feet</code>; class from the NMFC 13-tier density scale. Source: NMFTA published density scale, effective 19 July 2025 (Docket 2025-1).</p>
+        <p class="formula">Formula: <code>cubic feet = L × W × H (in) ÷ 1,728</code>; <code>density = total weight ÷ total cubic feet</code>; class from the NMFC 13-tier density scale. Source: NMFTA published density scale, effective 19 July 2025 (Docket 2025-1). <a href="#guide-cubic-feet">How to calculate cubic feet for a pallet →</a></p>
         <p class="notice"><strong>Estimate only — the carrier's class is final.</strong> Your commodity's own NMFC item may assign a different class than the density scale, and the carrier may reweigh, redimension and reclassify the shipment.</p>
       </section>
 
@@ -858,6 +866,29 @@
           <p class="guide-cta"><a href="#cwt-cost">Try the CWT Cost Estimator <span aria-hidden="true">→</span></a></p>
         </article>
 
+        <article class="guide" id="guide-cubic-feet">
+          <h3>How to calculate cubic feet for a pallet (and why it matters for freight class)</h3>
+          <p>Cubic feet is the volume your palletised shipment occupies in the trailer, and it is the first number the carrier needs: divide the weight by it and you get density, and density is what sets your freight class on the NMFC scale. A pallet that takes up a lot of space for its weight is priced as high-class freight, so getting the volume right is what keeps the class — and the rate — honest.</p>
+          <p>The formula is simple: multiply length × width × height in inches, then divide by 1,728 — the number of cubic inches in a cubic foot. Measure the finished handling unit, not just the goods: the pallet itself, the packaging and any overhang all count, and carriers measure the longest point in each direction.</p>
+          <div class="worked">
+            <h4>Worked example</h4>
+            <ol>
+              <li>Measure one palletised load: <strong>48 × 40 × 60 in</strong> (a standard 48 × 40 in pallet stacked to 60 in total height, pallet included), weighing <strong>1,200 lb</strong> including the pallet.</li>
+              <li>Cubic feet: 48 × 40 × 60 = 115,200 in³ ÷ 1,728 = <strong>66.67 cu ft</strong>.</li>
+              <li>Density: 1,200 lb ÷ 66.67 cu ft = <strong>18.00 pcf</strong>.</li>
+              <li>Class: 18.00 pcf falls in the 15 to less than 22.5 tier → <strong>Class 70</strong>.</li>
+            </ol>
+          </div>
+          <p>A second check shows why volume and weight move together: ship <strong>two identical pallets</strong> and the total volume doubles to <strong>133.33 cu ft</strong> and the total weight doubles to <strong>2,400 lb</strong> — but the density stays at <strong>18.00 pcf</strong>, so the class stays at <strong>Class 70</strong>. Adding identical pallets changes the space and the weight, never the class.</p>
+          <h4>Three ways the volume goes wrong</h4>
+          <ul>
+            <li><strong>Forgetting the pallet.</strong> A standard pallet adds roughly five to six inches of height and its own weight. Leave it out and the volume is understated, the density overstated — and the carrier's remeasurement can reclassify the shipment.</li>
+            <li><strong>Measuring the goods, not the unit.</strong> Shrink wrap, strapping and a carton that overhangs the pallet edge all add inches. Measure the longest point in each direction, exactly as the carrier will.</li>
+            <li><strong>Using feet instead of inches.</strong> The formula divides cubic inches by 1,728. If you measure in feet, multiply the three dimensions directly instead — mixing the two is the most common arithmetic slip.</li>
+          </ul>
+          <p class="guide-cta"><a href="#pallet-space">Try the Cubic Feet / Pallet Space Calculator <span aria-hidden="true">→</span></a></p>
+        </article>
+
       </section>
 
       <!-- FAQ -->
@@ -887,6 +918,11 @@
         <div class="faq-item">
           <h3>How do I calculate the cost from a CWT rate?</h3>
           <p>Divide the shipment weight in pounds by 100 to get hundredweight units, then multiply by the rate per CWT. Example: 1,250 lb is 12.5 CWT, so at $18.50 per CWT the linehaul is 12.5 × $18.50 = $231.25 — before the fuel surcharge, accessorial charges and minimum charges a real bill adds. <a href="#guide-cwt">Read the CWT guide</a>.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>How do I calculate cubic feet for a pallet?</h3>
+          <p>Multiply the pallet's length × width × height in inches and divide by 1,728. Example: a standard 48 × 40 in pallet stacked to 60 in total height is 48 × 40 × 60 = 115,200 in³ ÷ 1,728 = 66.67 cu ft. That volume divided into the weight gives the density that sets the freight class. <a href="#guide-cubic-feet">Read the cubic feet guide</a>.</p>
         </div>
 
         <div class="faq-item">
