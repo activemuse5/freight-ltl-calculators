@@ -86,6 +86,14 @@
         },
         {
           "@type": "Question",
+          "name": "Which weight do I pay for — actual or DIM weight?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The carrier bills the greater of the two: the actual scale weight and the DIM weight (length × width × height in inches, divided by the divisor, rounded up to the next whole pound). Example: a 48 × 40 × 60 in pallet weighing 1,200 lb has a DIM weight of 115,200 ÷ 139 = 828.78 lb, rounded up to 829 lb, so the actual weight of 1,200 lb is billed. The same pallet at 400 lb would bill 829 lb, because the DIM weight wins."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Is the class from this calculator guaranteed?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -673,7 +681,7 @@
             <p class="r-note" id="bill-why">DIM weight wins: at 38 lb it is greater than the actual weight of 30 lb, so the carrier bills 38 lb.</p>
           </div>
         </div>
-        <p class="formula">Formula: <code>billable weight = max(actual weight, DIM weight rounded up)</code>, where <code>DIM weight = L × W × H (in) ÷ divisor</code>. Source: carrier-published billing convention (FedEx and UPS).</p>
+        <p class="formula">Formula: <code>billable weight = max(actual weight, DIM weight rounded up)</code>, where <code>DIM weight = L × W × H (in) ÷ divisor</code>. Source: carrier-published billing convention (FedEx and UPS). <a href="#guide-billable">Billable weight vs actual weight: which one you pay for →</a></p>
         <p class="notice"><strong>Estimate only — the carrier's charge is final.</strong> The carrier measures and weighs the shipment itself, and your commodity's own NMFC item may assign a different class than the density scale for LTL freight.</p>
       </section>
 
@@ -889,6 +897,30 @@
           <p class="guide-cta"><a href="#pallet-space">Try the Cubic Feet / Pallet Space Calculator <span aria-hidden="true">→</span></a></p>
         </article>
 
+        <article class="guide" id="guide-billable">
+          <h3>Billable weight vs actual weight: which one you pay for</h3>
+          <p>When a carrier quotes you a rate, the rate is charged on the billable weight — and the billable weight is not always the number on the scale. Every shipment has two weights: the actual weight, what the scale reads, and the dimensional (DIM) weight, what the shipment's volume converts into. The carrier bills the greater of the two. If the freight is heavy and compact, the actual weight wins; if it is light and bulky, the DIM weight wins — and you pay for the space it takes up, not just the pounds it weighs.</p>
+          <p>The rule is a single comparison. First find the DIM weight: length × width × height in inches, divided by the divisor — 139 is the published FedEx divisor and the UPS Daily Rates divisor. Carriers round the DIM weight up to the next whole pound, then compare it with the actual weight. Whichever is larger is the billable weight, and it is the weight that sets the linehaul cost, the CWT charge and, for LTL freight, the density that sets the class.</p>
+          <div class="worked">
+            <h4>Worked example — heavy pallet: the actual weight wins</h4>
+            <ol>
+              <li>Measure the palletised load: <strong>48 × 40 × 60 in</strong>, weighing <strong>1,200 lb</strong> including the pallet — the same pallet from the cubic feet guide.</li>
+              <li>Cubic feet: 48 × 40 × 60 = 115,200 in³ ÷ 1,728 = <strong>66.67 cu ft</strong>.</li>
+              <li>DIM weight: 115,200 ÷ 139 = <strong>828.78 lb</strong>, rounded up to <strong>829 lb</strong>.</li>
+              <li>Billable weight: max(1,200 lb actual, 829 lb DIM) = <strong>1,200 lb</strong> — the actual weight wins, so you are billed for 1,200 lb.</li>
+            </ol>
+          </div>
+          <p>A second check with the same pallet, lightly loaded: at <strong>400 lb</strong> actual weight the DIM weight is still <strong>829 lb</strong> (the volume has not changed), so max(400 lb, 829 lb) = <strong>829 lb</strong> — the DIM weight wins, and you are billed for 829 lb even though the scale reads 400 lb. The same pallet, the same dimensions, more than double the billed weight — because the density has fallen to 6.00 pcf.</p>
+          <h4>Three ways the billed weight surprises shippers</h4>
+          <ul>
+            <li><strong>Paying for air.</strong> Light, bulky freight — foam, insulation, empty cartons — can bill at two or three times its scale weight. If the DIM weight is winning, the fix is physical: a smaller box, tighter packing or splitting the load.</li>
+            <li><strong>Forgetting the rounding.</strong> DIM weight is always rounded up to the next whole pound before the comparison. A DIM weight of 828.78 lb bills as 829 lb, never 828 lb — and a near-tie can tip the comparison.</li>
+            <li><strong>Using the wrong divisor.</strong> The 139 divisor (FedEx; UPS Daily Rates) gives a higher DIM weight than the 166 divisor (UPS Retail Rates). Run the divisor your carrier actually bills at, or the comparison can point the wrong way.</li>
+          </ul>
+          <p>One last point: the billable weight feeds everything downstream — the CWT linehaul, the density and the freight class — so a wrong billable weight quietly misprices the whole shipment. Treat every result here as an estimate: the carrier reweighs and redimensions the shipment itself, and its determination is final.</p>
+          <p class="guide-cta"><a href="#billable-weight">Try the Billable Weight Calculator <span aria-hidden="true">→</span></a></p>
+        </article>
+
       </section>
 
       <!-- FAQ -->
@@ -923,6 +955,11 @@
         <div class="faq-item">
           <h3>How do I calculate cubic feet for a pallet?</h3>
           <p>Multiply the pallet's length × width × height in inches and divide by 1,728. Example: a standard 48 × 40 in pallet stacked to 60 in total height is 48 × 40 × 60 = 115,200 in³ ÷ 1,728 = 66.67 cu ft. That volume divided into the weight gives the density that sets the freight class. <a href="#guide-cubic-feet">Read the cubic feet guide</a>.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Which weight do I pay for — actual or DIM weight?</h3>
+          <p>The carrier bills the greater of the two: the actual scale weight and the DIM weight (length × width × height in inches, divided by the divisor, rounded up to the next whole pound). Example: a 48 × 40 × 60 in pallet weighing 1,200 lb has a DIM weight of 115,200 ÷ 139 = 828.78 lb, rounded up to 829 lb, so the actual weight of 1,200 lb is billed. The same pallet at 400 lb would bill 829 lb, because the DIM weight wins. <a href="#guide-billable">Read the billable weight guide</a>.</p>
         </div>
 
         <div class="faq-item">
@@ -981,6 +1018,7 @@
               <li><a href="#guides">How freight class works</a></li>
               <li><a href="#guides">Density in 60 seconds</a></li>
               <li><a href="#guides">DIM weight explained</a></li>
+              <li><a href="#guide-billable">Billable weight: which one you pay for</a></li>
               <li><a href="#faq">FAQ</a></li>
             </ul>
           </div>
