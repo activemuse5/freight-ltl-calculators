@@ -95,6 +95,14 @@
         },
         {
           "@type": "Question",
+          "name": "What tool do I use to measure freight dimensions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A tape measure and a scale. Measure the longest point in each direction of the finished palletised load, round up to the next whole inch, weigh the whole unit including the pallet, then enter the numbers into the cubic-feet and freight-class calculators on this page."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Is the class from this calculator guaranteed?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -786,7 +794,7 @@
             </dl>
           </div>
         </div>
-        <p class="formula">Formula: <code>cubic feet = L × W × H (in) ÷ 1,728</code>; <code>density = total weight ÷ total cubic feet</code>; class from the NMFC 13-tier density scale. Source: NMFTA published density scale, effective 19 July 2025 (Docket 2025-1). <a href="#guide-cubic-feet">How to calculate cubic feet for a pallet →</a></p>
+        <p class="formula">Formula: <code>cubic feet = L × W × H (in) ÷ 1,728</code>; <code>density = total weight ÷ total cubic feet</code>; class from the NMFC 13-tier density scale. Source: NMFTA published density scale, effective 19 July 2025 (Docket 2025-1). <a href="#guide-cubic-feet">How to calculate cubic feet for a pallet →</a> <a href="#guide-measure-dims">How to measure freight dimensions →</a></p>
         <p class="notice"><strong>Estimate only — the carrier's class is final.</strong> Your commodity's own NMFC item may assign a different class than the density scale, and the carrier may reweigh, redimension and reclassify the shipment.</p>
       </section>
 
@@ -922,6 +930,28 @@
           <p class="guide-cta"><a href="#billable-weight">Try the Billable Weight Calculator <span aria-hidden="true">→</span></a></p>
         </article>
 
+        <article class="guide" id="guide-measure-dims">
+          <h3>How to measure freight dimensions — and which tool gives you the answer</h3>
+          <p><strong>What you need:</strong> a tape measure, a scale, and a pen. The "tool" for measuring freight dimensions is the tape measure in your hand plus the calculators on this page — there is no separate gadget to buy.</p>
+          <p><strong>Measure the finished handling unit, not just the goods.</strong> Measure length, width and height at the longest straight-line point in each direction, including anything that sticks out: the pallet, the packaging, shrink wrap, strapping, and any carton overhanging the pallet edge. A standard pallet adds roughly five to six inches of height and its own weight — leave it out and your density comes out too high, and the carrier's remeasurement can reclassify the shipment and rebill you. Round each measurement <strong>up</strong> to the next whole inch.</p>
+          <div class="worked">
+            <h4>Worked example — a palletised load, 36 × 36 × 48 in, 600 lb</h4>
+            <ol>
+              <li>Volume: 36 × 36 × 48 = 62,208 cubic inches ÷ 1,728 = <strong>36.00 cubic feet</strong>.</li>
+              <li>Density: 600 lb ÷ 36.00 cu ft = <strong>16.67 lb per cubic foot</strong> → <strong>Class 70</strong> on the current 13-tier NMFC density scale (15 to less than 22.5 pcf).</li>
+              <li>Dimensional weight: 62,208 ÷ 139 = <strong>447.54 lb</strong>, rounded up to <strong>448 lb</strong>. The billable weight is the greater of actual (600 lb) and DIM (448 lb) — here <strong>600 lb</strong>.</li>
+            </ol>
+          </div>
+          <h4>Three mistakes that cost money</h4>
+          <ul>
+            <li><strong>Measuring the goods instead of the whole unit.</strong> Shrink wrap, strapping and a carton that overhangs the pallet edge all add inches. Measure the longest point in each direction, exactly as the carrier will.</li>
+            <li><strong>Forgetting the pallet's height and weight.</strong> A pallet adds roughly five to six inches of height plus its own weight. Leave it out and your density comes out too high.</li>
+            <li><strong>Mixing feet and inches.</strong> The ÷ 1,728 step only works when all three dimensions are in inches. If you measure in feet, multiply the three dimensions directly instead.</li>
+          </ul>
+          <p><strong>What to do with your numbers:</strong> enter length, width, height and weight into the Cubic Feet and Freight Class tools at the top of this page — they do the arithmetic above instantly. Remember: this is an estimate. The carrier measures and weighs the shipment itself, and its determination is final.</p>
+          <p class="guide-cta"><a href="#pallet-space">Try the Cubic Feet / Pallet Space Calculator <span aria-hidden="true">→</span></a> <a href="#freight-class">Try the Freight Class Calculator <span aria-hidden="true">→</span></a></p>
+        </article>
+
       </section>
 
       <!-- FAQ -->
@@ -961,6 +991,11 @@
         <div class="faq-item">
           <h3>Which weight do I pay for — actual or DIM weight?</h3>
           <p>The carrier bills the greater of the two: the actual scale weight and the DIM weight (length × width × height in inches, divided by the divisor, rounded up to the next whole pound). Example: a 48 × 40 × 60 in pallet weighing 1,200 lb has a DIM weight of 115,200 ÷ 139 = 828.78 lb, rounded up to 829 lb, so the actual weight of 1,200 lb is billed. The same pallet at 400 lb would bill 829 lb, because the DIM weight wins. <a href="#guide-billable">Read the billable weight guide</a>.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>What tool do I use to measure freight dimensions?</h3>
+          <p>A tape measure and a scale. Measure the longest point in each direction of the finished palletised load, round up to the next whole inch, weigh the whole unit including the pallet, then enter the numbers into the cubic-feet and freight-class calculators on this page. <a href="#guide-measure-dims">Read the measuring guide</a>.</p>
         </div>
 
         <div class="faq-item">
@@ -1021,6 +1056,7 @@
               <li><a href="#guides">Density in 60 seconds</a></li>
               <li><a href="#guides">DIM weight explained</a></li>
               <li><a href="#guide-billable">Billable weight: which one you pay for</a></li>
+              <li><a href="#guide-measure-dims">How to measure freight dimensions</a></li>
               <li><a href="#faq">FAQ</a></li>
             </ul>
           </div>
