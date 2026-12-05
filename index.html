@@ -262,6 +262,8 @@
       .result dt { color: var(--result-muted); font-size: 0.92rem; }
       .result dd { margin: 0; font-family: "IBM Plex Mono", monospace; font-weight: 600; text-align: right; }
       .result .r-note { margin-top: 12px; font-size: 0.93rem; color: var(--result-ink); }
+      .next{margin:14px 0 0;font-size:.92rem;color:var(--result-muted)}
+      .next a{font-weight:700}
       .formula { margin-top: 14px; font-size: 0.88rem; color: var(--muted); }
       .formula code { font-family: "IBM Plex Mono", monospace; font-size: 0.85em; }
       .notice {
@@ -492,6 +494,7 @@
               <div class="r-row"><dt>Density tier</dt><dd id="fc-tier">10 to &lt;12 pcf</dd></div>
               <div class="r-row"><dt>Total weight</dt><dd id="fc-totalwt">500 lb</dd></div>
             </dl>
+            <p class="next">Next step: <a href="#density">check the density behind this class</a> →</p>
           </div>
         </div>
         <p class="formula">Formula: <code>cubic feet = L × W × H (in) ÷ 1,728</code>; <code>density = total weight (lb) ÷ total cubic feet</code>; class from the NMFC 13-tier density scale. Source: NMFTA published density scale, effective 19 July 2025 (Docket 2025-1).</p>
@@ -573,6 +576,7 @@
               <div class="r-row"><dt>Cubic feet</dt><dd id="den-cuft">44.44 cu ft</dd></div>
               <div class="r-row"><dt>Density (metric)</dt><dd id="den-metric">180.21 kg/m³</dd></div>
             </dl>
+            <p class="next">Next step: <a href="#freight-class">see which class this density gives you</a> →</p>
           </div>
         </div>
         <p class="formula">Formula: <code>cubic feet = L × W × H (in) ÷ 1,728</code>; <code>density (pcf) = weight (lb) ÷ cubic feet</code>; <code>kg/m³ = pcf × 16.0185</code>. Source: standard carrier density convention; NMFTA density scale uses pounds per cubic foot.</p>
@@ -625,6 +629,7 @@
               <div class="r-row"><dt>Cubic inches</dt><dd id="dim-cuin">5,184 in³</dd></div>
               <div class="r-row"><dt>DIM weight (exact)</dt><dd id="dim-exact">37.29 lb</dd></div>
             </dl>
+            <p class="next">Next step: <a href="#billable-weight">see which weight the carrier actually bills</a> →</p>
           </div>
         </div>
         <p class="formula">Formula: <code>DIM weight = L × W × H (in) ÷ divisor</code>, rounded up to the next whole pound. Source: carrier-published divisors — 139 (FedEx; UPS Daily Rates) and 166 (UPS Retail Rates).</p>
@@ -689,6 +694,7 @@
               <div class="r-row"><dt>Actual weight</dt><dd id="bill-actual-out">30 lb</dd></div>
             </dl>
             <p class="r-note" id="bill-why">DIM weight wins: at 38 lb it is greater than the actual weight of 30 lb, so the carrier bills 38 lb.</p>
+            <p class="next">Next step: <a href="#guide-cwt">turn this weight into a linehaul cost</a> →</p>
           </div>
         </div>
         <p class="formula">Formula: <code>billable weight = max(actual weight, DIM weight rounded up)</code>, where <code>DIM weight = L × W × H (in) ÷ divisor</code>. Source: carrier-published billing convention (FedEx and UPS). <a href="#guide-billable">Billable weight vs actual weight: which one you pay for →</a></p>
@@ -728,6 +734,7 @@
               <div class="r-row"><dt>Hundredweight units</dt><dd id="cwt-units">12.50 CWT</dd></div>
               <div class="r-row"><dt>Cost per pound</dt><dd id="cwt-perlb">about $0.19</dd></div>
             </dl>
+            <p class="next">Next step: <a href="#guide-measure-dims">measure it right — how to measure freight dimensions</a> →</p>
           </div>
         </div>
         <p class="formula">Formula: <code>cost = (weight in lb ÷ 100) × rate per CWT</code>. Source: standard LTL hundredweight pricing convention. <a href="#guide-cwt">How CWT pricing works →</a></p>
@@ -793,6 +800,7 @@
               <div class="r-row"><dt>Total weight</dt><dd id="pal-totalwt">800 lb</dd></div>
               <div class="r-row"><dt>Overall density</dt><dd id="pal-density">20.00 pcf</dd></div>
             </dl>
+            <p class="next">Next step: <a href="#guide-cubic-feet">how to calculate cubic feet for a pallet</a> →</p>
           </div>
         </div>
         <p class="formula">Formula: <code>cubic feet = L × W × H (in) ÷ 1,728</code>; <code>density = total weight ÷ total cubic feet</code>; class from the NMFC 13-tier density scale. Source: NMFTA published density scale, effective 19 July 2025 (Docket 2025-1). <a href="#guide-cubic-feet">How to calculate cubic feet for a pallet →</a> <a href="#guide-measure-dims">How to measure freight dimensions →</a></p>
@@ -1321,6 +1329,6 @@
       })();
     </script>
   
-<section style="max-width:900px;margin:24px auto;padding:16px 20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;font-family:inherit"><h2 style="margin:0 0 8px;font-size:1.05rem">More free calculators</h2><p style="margin:0;line-height:1.9"><a href="https://activemuse5.github.io/">Activemuse5 Tools</a> · <a href="https://activemuse5.github.io/freelance-money-toolkit/">Freelance Money Toolkit</a> · <a href="https://activemuse5.github.io/home-diy-calculators/">Home DIY Calculators</a> · <a href="https://activemuse5.github.io/pet-care-calculators/">Pet Care Calculators</a> · <a href="https://activemuse5.github.io/fitness-calculators/">Fitness Calculators</a> · <a href="https://activemuse5.github.io/gpa-grade-calculators/">GPA & Grade Calculators</a> · <a href="https://activemuse5.github.io/date-time-calculators/">Date & Time Calculators</a> · <a href="https://activemuse5.github.io/tip-bill-calculators/">Tip & Bill Calculators</a> · <a href="https://activemuse5.github.io/roofing-calculators/">Roofing Calculators</a> · <a href="https://activemuse5.github.io/paycheck-calculators/">Paycheck Calculators</a></p></section>
+<section style="max-width:900px;margin:24px auto;padding:16px 20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;font-family:inherit"><h2 style="margin:0 0 8px;font-size:1.05rem">More free calculators</h2><p style="margin:0;line-height:1.9"><a href="https://activemuse5.github.io/">Activemuse5 Tools</a> · <a href="https://activemuse5.github.io/freelance-money-toolkit/">Freelance Money Toolkit</a> · <a href="https://activemuse5.github.io/home-diy-calculators/">Home DIY Calculators</a> · <a href="https://activemuse5.github.io/pet-care-calculators/">Pet Care Calculators</a> · <a href="https://activemuse5.github.io/fitness-calculators/">Fitness Calculators</a> · <a href="https://activemuse5.github.io/gpa-grade-calculators/">GPA & Grade Calculators</a> · <a href="https://activemuse5.github.io/date-time-calculators/">Date & Time Calculators</a> · <a href="https://activemuse5.github.io/tip-bill-calculators/">Tip & Bill Calculators</a> · <a href="https://activemuse5.github.io/roofing-calculators/">Roofing Calculators</a> · <a href="https://activemuse5.github.io/paycheck-calculators/">Paycheck Calculators</a> · <a href="https://activemuse5.github.io/electricity-energy-calculators/">Electricity &amp; Energy Calculators</a></p></section>
 </body>
 </html>
