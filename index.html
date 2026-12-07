@@ -118,6 +118,14 @@
             "@type": "Answer",
             "text": "No. It is an estimate from the published density scale. Your commodity's own NMFC item may set a different class, and handling, stowability or liability can change it too. The carrier may also reweigh, redimension and reclassify your shipment. The carrier's determination is final."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "What is PCF in freight?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PCF stands for pounds per cubic foot — the density of a shipment, calculated as weight in pounds divided by volume in cubic feet. The NMFC density scale reads PCF to set the freight class: for example, 11.25 pcf falls in the 10 to less than 12 tier, which is Class 92.5. Read the PCF guide."
+          }
         }
       ]
     }
@@ -588,7 +596,7 @@
             <p class="next">Next step: <a href="#freight-class">see which class this density gives you</a> →</p>
           </div>
         </div>
-        <p class="formula">Formula: <code>cubic feet = L × W × H (in) ÷ 1,728</code>; <code>density (pcf) = weight (lb) ÷ cubic feet</code>; <code>kg/m³ = pcf × 16.0185</code>. Source: standard carrier density convention; NMFTA density scale uses pounds per cubic foot.</p>
+        <p class="formula">Formula: <code>cubic feet = L × W × H (in) ÷ 1,728</code>; <code>density (pcf) = weight (lb) ÷ cubic feet</code>; <code>kg/m³ = pcf × 16.0185</code>. Source: standard carrier density convention; NMFTA density scale uses pounds per cubic foot. <a href="#guide-pcf">What is PCF? →</a></p>
         <p class="notice"><strong>Estimate only — the carrier's class is final.</strong> Density alone does not set every class: your commodity's own NMFC item may assign a different class than the density scale.</p>
       </section>
 
@@ -970,6 +978,28 @@
           <p class="guide-cta"><a href="#pallet-space">Try the Cubic Feet / Pallet Space Calculator <span aria-hidden="true">→</span></a> <a href="#freight-class">Try the Freight Class Calculator <span aria-hidden="true">→</span></a></p>
         </article>
 
+        <article class="guide" id="guide-pcf">
+          <h3>What is PCF? Pounds per cubic foot and your freight class</h3>
+          <p>PCF stands for pounds per cubic foot: the weight of a shipment divided by the volume it occupies. It is the density number the NMFC scale reads, so it is the number that sets your freight class on the density scale. Two shipments can weigh the same and still land in very different classes — the one packed into less space has the higher PCF and the lower class.</p>
+          <p>The formula has two steps. First find the volume in cubic feet: multiply length × width × height in inches and divide by 1,728. Then divide the weight in pounds by that volume. That is all PCF is: <code>PCF = weight (lb) ÷ cubic feet</code>.</p>
+          <div class="worked">
+            <h4>Worked example — the Density Calculator's own defaults</h4>
+            <ol>
+              <li>Measure one piece: <strong>40 × 48 × 40 in</strong>, weighing <strong>500 lb</strong>.</li>
+              <li>Cubic feet: 40 × 48 × 40 = 76,800 in³ ÷ 1,728 = <strong>44.44 cu ft</strong>.</li>
+              <li>PCF: 500 lb ÷ 44.44 cu ft = <strong>11.25 pcf</strong>.</li>
+              <li>Class: 11.25 pcf falls in the 10 to less than 12 tier → <strong>Class 92.5</strong>.</li>
+            </ol>
+          </div>
+          <h4>More examples — and the boundaries</h4>
+          <p>A standard pallet stacked high and lightly loaded: <strong>48 × 40 × 60 in, 600 lb</strong> → 115,200 in³ ÷ 1,728 = <strong>66.67 cu ft</strong>; 600 ÷ 66.67 = <strong>9.00 pcf</strong> → the 8 to less than 10 tier → <strong>Class 100</strong>. A small, very heavy box: <strong>24 × 24 × 24 in, 800 lb</strong> → 13,824 in³ ÷ 1,728 = <strong>8.00 cu ft</strong>; 800 ÷ 8.00 = <strong>100.00 pcf</strong> → 50 pcf or more → <strong>Class 50</strong>, the lowest class on the scale.</p>
+          <p>Boundaries matter because the scale's lower bound is inclusive: exactly 15.00 pcf is Class 70, not Class 85. A <strong>48 × 40 × 36 in</strong> pallet weighing <strong>600 lb</strong> is 69,120 in³ ÷ 1,728 = <strong>40.00 cu ft</strong>, so 600 ÷ 40.00 = exactly <strong>15.00 pcf</strong> → the 15 to less than 22.5 tier → <strong>Class 70</strong>. The same pallet at <strong>480 lb</strong> is 480 ÷ 40.00 = exactly <strong>12.00 pcf</strong> → the 12 to less than 15 tier → <strong>Class 85</strong>. A pound either side of a boundary can move the class, which is why carriers measure and weigh the finished unit so carefully.</p>
+          <h4>PCF in metric units</h4>
+          <p>If you work in metric, multiply PCF by 16.0185 to get kilograms per cubic metre: 11.25 pcf × 16.0185 = <strong>180.21 kg/m³</strong> — the same figure the Density Calculator shows as its metric readout. The class is always read from the PCF value, whichever unit you started in.</p>
+          <p>One caveat, as with every result on this page: PCF gives an estimate from the published density scale. Your commodity's own NMFC item may set a different class, and handling, stowability or liability can change it too. The carrier's determination is final.</p>
+          <p class="guide-cta"><a href="#density">Try the Density Calculator <span aria-hidden="true">→</span></a></p>
+        </article>
+
       </section>
 
       <!-- FAQ -->
@@ -1019,6 +1049,11 @@
         <div class="faq-item">
           <h3>Is the class from this calculator guaranteed?</h3>
           <p>No. It is an estimate from the published density scale. Your commodity's own NMFC item may set a different class, and handling, stowability or liability can change it too. The carrier may also reweigh, redimension and reclassify your shipment. The carrier's determination is final.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>What is PCF in freight?</h3>
+          <p>PCF stands for pounds per cubic foot — the density of a shipment, calculated as weight in pounds divided by volume in cubic feet. The NMFC density scale reads PCF to set the freight class: for example, 11.25 pcf falls in the 10 to less than 12 tier, which is Class 92.5. <a href="#guide-pcf">Read the PCF guide</a>.</p>
         </div>
       </section>
 
@@ -1075,6 +1110,7 @@
               <li><a href="#guides">DIM weight explained</a></li>
               <li><a href="#guide-billable">Billable weight: which one you pay for</a></li>
               <li><a href="#guide-measure-dims">How to measure freight dimensions</a></li>
+              <li><a href="#guide-pcf">What is PCF? Pounds per cubic foot</a></li>
               <li><a href="#faq">FAQ</a></li>
             </ul>
           </div>
@@ -1338,6 +1374,6 @@
       })();
     </script>
   
-<section style="max-width:900px;margin:24px auto;padding:16px 20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;font-family:inherit"><h2 style="margin:0 0 8px;font-size:1.05rem">More free calculators</h2><p style="margin:0;line-height:1.9"><a href="https://activemuse5.github.io/">Activemuse5 Tools</a> · <a href="https://activemuse5.github.io/freelance-money-toolkit/">Freelance Money Toolkit</a> · <a href="https://activemuse5.github.io/home-diy-calculators/">Home DIY Calculators</a> · <a href="https://activemuse5.github.io/pet-care-calculators/">Pet Care Calculators</a> · <a href="https://activemuse5.github.io/fitness-calculators/">Fitness Calculators</a> · <a href="https://activemuse5.github.io/gpa-grade-calculators/">GPA & Grade Calculators</a> · <a href="https://activemuse5.github.io/date-time-calculators/">Date & Time Calculators</a> · <a href="https://activemuse5.github.io/tip-bill-calculators/">Tip & Bill Calculators</a> · <a href="https://activemuse5.github.io/roofing-calculators/">Roofing Calculators</a> · <a href="https://activemuse5.github.io/paycheck-calculators/">Paycheck Calculators</a> · <a href="https://activemuse5.github.io/electricity-energy-calculators/">Electricity &amp; Energy Calculators</a> · <a href="https://activemuse5.github.io/sales-tax-calculators/">Sales Tax Calculators</a></p></section>
+<section style="max-width:900px;margin:24px auto;padding:16px 20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;font-family:inherit"><h2 style="margin:0 0 8px;font-size:1.05rem">More free calculators</h2><p style="margin:0;line-height:1.9"><a href="https://activemuse5.github.io/">Activemuse5 Tools</a> · <a href="https://activemuse5.github.io/freelance-money-toolkit/">Freelance Money Toolkit</a> · <a href="https://activemuse5.github.io/home-diy-calculators/">Home DIY Calculators</a> · <a href="https://activemuse5.github.io/pet-care-calculators/">Pet Care Calculators</a> · <a href="https://activemuse5.github.io/fitness-calculators/">Fitness Calculators</a> · <a href="https://activemuse5.github.io/gpa-grade-calculators/">GPA & Grade Calculators</a> · <a href="https://activemuse5.github.io/date-time-calculators/">Date & Time Calculators</a> · <a href="https://activemuse5.github.io/tip-bill-calculators/">Tip & Bill Calculators</a> · <a href="https://activemuse5.github.io/roofing-calculators/">Roofing Calculators</a> · <a href="https://activemuse5.github.io/paycheck-calculators/">Paycheck Calculators</a> · <a href="https://activemuse5.github.io/electricity-energy-calculators/">Electricity &amp; Energy Calculators</a> · <a href="https://activemuse5.github.io/sales-tax-calculators/">Sales Tax Calculators</a> · <a href="https://activemuse5.github.io/pallet-calculators/">Pallet Calculators</a></p></section>
 </body>
 </html>
