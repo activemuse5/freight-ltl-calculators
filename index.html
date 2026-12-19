@@ -384,6 +384,7 @@
       .footer-grid ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
       .footer-grid a { text-decoration: none; font-weight: 500; }
       .footer-grid a:hover { text-decoration: underline; }
+      .site-footer .footer-grid a, .site-footer > p a { display: inline-flex; align-items: center; box-sizing: border-box; min-height: 32px; padding: 2px 3px; }
       .footer-bottom { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); }
       @media (max-width: 760px) {
         .topnav-inner { padding: 8px 16px; align-items: flex-start; }
@@ -1031,6 +1032,23 @@
           <p class="guide-cta"><a href="#density">Try the Density Calculator <span aria-hidden="true">→</span></a></p>
         </article>
 
+        <article class="guide" id="guide-linear-feet">
+          <h3>LTL linear feet: how carriers measure the trailer space your freight takes</h3>
+          <p>Linear feet answer a different question from weight or cubic feet: how much trailer length does your shipment occupy? One linear foot is one foot of trailer length, using the full usable width. So two shipments of equal weight and volume can take very different space — pallets spread across the width use fewer linear feet than the same pallets in a single row, and freight that cannot be stacked or loaded side by side can use far more than its footprint suggests.</p>
+          <div class="worked">
+            <h4>Worked example — six 48 × 40 in pallets, two ways</h4>
+            <ol>
+              <li><strong>Side by side:</strong> turn each pallet so its 48 in side runs across the trailer, 40 in along it. Two across need 48 + 48 = <strong>96 in of width</strong>. Six pallets make 6 ÷ 2 = 3 rows; 3 × 40 in = 120 in → 120 ÷ 12 = <strong>10 linear feet</strong>.</li>
+              <li><strong>Single row:</strong> the same six pallets one behind another, 48 in side along the trailer: 6 × 48 in = 288 in → 288 ÷ 12 = <strong>24 linear feet</strong>. Only the arrangement changed, yet the space claimed more than doubled.</li>
+              <li><strong>One pallet alone</strong> in that orientation takes 48 ÷ 12 = <strong>4 linear feet</strong>, though it fills only part of the width — the rest of that trailer slice may be unusable for other freight.</li>
+            </ol>
+          </div>
+          <p>Carriers and brokers ask for linear feet because trailer length is the scarce resource in LTL: space your freight blocks cannot be sold to another shipper. A quote may therefore reflect linear feet alongside weight, class and dimensions, and some carriers price differently when a shipment takes a large share of the trailer or cannot be stacked. Thresholds are each carrier's own; treat your figure as an estimate for quote discussions, not a rate.</p>
+          <p>To estimate yours, sketch the floor plan: pallets across the usable width, rows that makes, and each row's depth in inches; multiply rows by depth, divide by 12, and round up if your carrier counts part-feet that way. Allow for overhang, uneven stacking and freight nothing may be loaded on top of — each can push the real figure above the tidy pallet maths. Measure finished, wrapped units, pallet included, as for density.</p>
+          <p>Linear feet do not replace this page's other numbers: density still sets the estimated class and weight drives hundredweight pricing. They explain why a light, bulky, unstackable load can cost more than its weight suggests. Estimates only here — no live rates — and the carrier's measurement and rules are final.</p>
+          <p class="guide-cta"><a href="#pallet-space">Try the Cubic Feet / Pallet Space Calculator <span aria-hidden="true">→</span></a></p>
+        </article>
+
       </section>
 
       <!-- FAQ -->
@@ -1100,12 +1118,12 @@
           <div class="trust-card">
             <h3>About</h3>
             <p>Freight / LTL Calculators is a set of free, browser-based tools for shippers, sellers and small businesses who need a quick freight class, density, DIM weight or CWT estimate before talking to a carrier. Every result is an estimate only — there are no live rate quotes and no NMFC item-number lookup here. The class scale and formulas come from published sources: NMFTA's published density scale (effective 19 July 2025) and carrier-published conventions from FedEx, UPS and Estes Express Lines.</p>
-<p><strong>Who runs this site:</strong> This site is part of <a href="https://activemuse5.github.io/">ActiveMuse Tools</a>, a collection of free calculators created and maintained by <strong>Janmesh Kumar</strong>, an individual based in India. Each tool shows the formula it uses, and the formulas and figures are checked against published sources before a tool is published. If you spot a number that looks wrong, corrections are welcome by email at <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a>. More about the project: <a href="https://activemuse5.github.io/about/">About ActiveMuse Tools</a>.</p>
+<p><strong>Who is behind these freight tools:</strong> <strong>Janmesh Kumar</strong> — an individual based in India, not a carrier or broker — builds and looks after this page as one of the free calculators at <a href="https://activemuse5.github.io/">ActiveMuse Tools</a>. Every calculator here prints the formula behind its result, and those formulas and scale figures are checked against published sources before they go live. Spotted a class, density or CWT figure that looks off? Send the inputs you used to <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a> so it can be reproduced and fixed. Background on the wider project is on the <a href="https://activemuse5.github.io/about/">About ActiveMuse Tools</a> page.</p>
           </div>
           <div class="trust-card">
             <h3>Privacy</h3>
-<p><strong>Advertising and analytics:</strong> Ads may be shown on this site through Google AdSense. Google and other third-party vendors use cookies — including the Google advertising cookie — to serve ads based on your visits to this and other websites, and to measure how those ads perform. Other third-party vendors or ad networks (ad technology partners) may also serve ads here; they may place and read cookies, use web beacons and use IP addresses as a result of ad serving. Google lists its commonly used ad technology partners in its <a href="https://support.google.com/admanager/answer/10113006">ad technology partner information</a>, and the full vendor and consent details are in the Privacy Policy linked below. This site also uses Google Analytics (property G-ZJWC6DHDZ5), which sets first-party cookies and collects usage data such as the pages you view, your approximate location, device and browser information, and how you arrived at the site; it does not receive anything you type into the calculators. You can opt out of personalised advertising at <a href="https://adssettings.google.com">Google Ads Settings</a> or through the industry opt-out at <a href="https://optout.aboutads.info">optout.aboutads.info</a>, and you can read <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites or apps that use our services</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>. The full statement for this whole site is at <a href="https://activemuse5.github.io/privacy/">Privacy Policy</a>.</p>
-            <p>Everything on this page runs in your browser. The numbers you enter are never sent anywhere and never stored by this page — there is no account and no sign-up. The page does send page-view counts to Google Analytics (property G-ZJWC6DHDZ5); it sends no calculator inputs. Close the tab and nothing remains.</p>
+<p><strong>Ads and measurement on this page:</strong> Google AdSense may place advertising here. To choose and measure those ads, Google and other third-party vendors set and read cookies — the Google advertising cookie among them — drawing on your visits to this and other sites. Further vendors or ad networks (ad technology partners) may also serve ads on the page, and ad serving can involve them placing and reading cookies, using web beacons and seeing IP addresses; Google's commonly used partners are listed in its <a href="https://support.google.com/admanager/answer/10113006">ad technology partner information</a>, with full vendor and consent details in the Privacy Policy linked at the end of this paragraph. Separately, Google Analytics (property G-ZJWC6DHDZ5) counts visits using first-party cookies, recording usage such as pages viewed, approximate location, device and browser details and how you arrived — never anything typed into the freight calculators. Personalised ads can be switched off at <a href="https://adssettings.google.com">Google Ads Settings</a> or via the industry opt-out at <a href="https://optout.aboutads.info">optout.aboutads.info</a>; Google explains its side in <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites or apps that use our services</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>. The complete statement covering this site is the <a href="https://activemuse5.github.io/privacy/">Privacy Policy</a>.</p>
+            <p>Your shipment dimensions and weights stay on your own device: the calculations run locally in the browser, nothing you type is transmitted or saved by this page, and there is no account to create. The only reporting is page-view counting to Google Analytics (property G-ZJWC6DHDZ5), which receives no calculator inputs. Closing the tab leaves nothing behind.</p>
           </div>
           <div class="trust-card">
             <h3>Terms</h3>
@@ -1151,6 +1169,7 @@
               <li><a href="#guide-measure-dims">How to measure freight dimensions</a></li>
               <li><a href="#guide-pcf">What is PCF? Pounds per cubic foot</a></li>
               <li><a href="#guide-lower-class">How to lower your freight class (and your freight bill)</a></li>
+              <li><a href="#guide-linear-feet">LTL linear feet: trailer space explained</a></li>
               <li><a href="#faq">FAQ</a></li>
             </ul>
           </div>
@@ -1166,7 +1185,7 @@
           <p>Freight / LTL Calculators — free LTL tools. Estimates only — the carrier's class is final.</p>
           <p>Sources: NMFTA (NMFC density scale, Docket 2025-1), FedEx, UPS and Estes Express Lines. The density scale shown on this page is the one effective 19 July 2025.</p>
         </div>
-      <p style="flex-basis:100%">Operated by Janmesh Kumar, an individual based in India · <a href="https://activemuse5.github.io/">ActiveMuse Tools home</a> · <a href="https://activemuse5.github.io/about/">About</a> · <a href="https://activemuse5.github.io/privacy/">Privacy Policy</a> · <a href="https://activemuse5.github.io/contact/">Contact</a> · <a href="https://activemuse5.github.io/terms/">Terms of Use</a> · Last updated: 11 December 2026.</p>
+      <p style="flex-basis:100%">Operated by Janmesh Kumar, an individual based in India · <a href="https://activemuse5.github.io/">ActiveMuse Tools home</a> · <a href="https://activemuse5.github.io/about/">About</a> · <a href="https://activemuse5.github.io/privacy/">Privacy Policy</a> · <a href="https://activemuse5.github.io/contact/">Contact</a> · <a href="https://activemuse5.github.io/terms/">Terms of Use</a> · Last updated: 19 December 2026.</p>
   </footer>
 
     </main>
